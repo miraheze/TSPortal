@@ -39,7 +39,7 @@ Route::get( 'dpa/{dpa}/{username}', static function ( DPA $dpa, string $username
 	return response()->json( [
 		'dpa-id' => $dpa->id,
 		'username' => $username,
-		'match' => $dpa->user->username === $username,
+		'match' => $dpa->completed === null && $dpa->user->username === $username,
 	] );
 } );
 
