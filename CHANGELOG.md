@@ -5,6 +5,22 @@ The main reasoning behind this choice is the software is not built to be extende
 
 ## [Unreleased](https://github.com/miraheze/TSPortal/compare/v38...main)
 
+## Version 39 (2026-12-XX)
+
+### Fixed
+
+- Fixed the DPA validation API to not match DPA requests that are already closed.
+
+### Changed
+
+- Upgraded external libraries:
+  - SECURITY: Upgraded guzzlehttp/guzzle from 8.3.1 to 8.9.1.
+  - SECURITY: Upgraded laravel/framework from 13.39.0 to 13.49.0.
+  - Upgraded laravel/serializable-closure from 2.1.0 to 2.2.0.
+  - Upgraded laravel/socialite from 5.31.0 to 5.33.0.
+  - Upgraded laravel/tinker from 3.0.2 to 3.2.0.
+  - Upgraded phpunit/phpunit from 13.4.5 to 13.5.6.
+
 ## Version 38 (2026-11-02)
 
 ### Added
